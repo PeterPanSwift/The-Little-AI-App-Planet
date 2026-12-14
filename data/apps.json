@@ -1892,6 +1892,18 @@
         "請製作網頁，可以上傳 mp3 和歌詞，用一樣的聲音搭配另一種語言唱出歌曲"
       ],
       "GitHub": "https://github.com/PeterPanSwift/SingLingo"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "請 AI 將投影片做成有趣的教學影片",
+      "platform": "AI",
+      "description": "請 AI 將 96 頁的認識 AI 投影片做成有趣的教學影片，講解投影片每一頁",
+      "image": "請 AI 將投影片做成有趣的教學影片",
+      "notes": [],
+      "AI": "ChatGPT, GPT 6.3 Astra, high",
+      "prompt": [
+        "製作類似六人行的幽默喜劇影片，要非常好笑，講解投影片每一頁，搭配好聽的台灣中文配音 tts"
+      ]
     }
   ]
 }
