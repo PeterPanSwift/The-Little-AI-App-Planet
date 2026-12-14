@@ -1894,6 +1894,21 @@
       "GitHub": "https://github.com/PeterPanSwift/SingLingo"
     },
     {
+      "date": "2026-12-13",
+      "title": "BIALETTI 經典摩卡壺泡拿鐵",
+      "platform": "AI",
+      "description": "生成用摩卡壺製作冰拿鐵咖啡的動畫影片",
+      "image": "BIALETTI 經典摩卡壺泡拿鐵",
+      "notes": [
+        "C++: 建立 3D 模型、渲染畫面\n流體模擬演算法: 模擬咖啡與鮮奶交融\nProcedural Animation(程序化動畫)\nPython: 製作字幕、配樂、音效\nNumPy、SciPy: 合成樂器聲音與環境音效\nOpenCV、Pillow: 畫面後製、文字排版\nFFmpeg: 合成 MP4 影片"
+      ],
+      "AI": "ChatGPT, GPT 6.3 Astra, high",
+      "prompt": [
+        "請製作用 BIALETTI 經典摩卡壺製作冰拿鐵咖啡的動畫影片，要非常有質感"
+      ],
+      "website": "https://www.youtube.com/watch?v=4hmwrdIiXg4"
+    },
+    {
       "date": "2026-12-14",
       "title": "請 AI 將投影片做成有趣的教學影片",
       "platform": "AI",
