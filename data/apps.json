@@ -1921,6 +1921,19 @@
       ]
     },
     {
+      "date": "2026-12-15",
+      "title": "利用 Gemini Notebook 將投影片生成沉浸式語音摘要",
+      "platform": "AI",
+      "description": "將投影片 \"Nano Banana 3、從 Claude 使用 Banana、Google Flow\" 變成有趣的情侶吵架語音討論",
+      "image": "利用 Gemini Notebook 將投影片生成沉浸式語音摘要",
+      "notes": [],
+      "AI": "Gemini",
+      "prompt": [
+        "年輕的大學生情侶正在吵架，激烈地討論投影片提到的重點"
+      ],
+      "website": "https://notebook.google.com/notebook/5108d47e-0a11-4ff5-80b5-6995796a20b4/artifact/83f752c6-eb1c-498f-8ca6-d24213183b7d62340-3826-42a5-9839-161245bac116"
+    },
+    {
       "date": "2026-12-16",
       "title": "用小王子學英文",
       "platform": "Website",
