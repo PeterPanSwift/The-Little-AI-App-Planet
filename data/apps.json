@@ -1919,6 +1919,22 @@
       "prompt": [
         "製作類似六人行的幽默喜劇影片，要非常好笑，講解投影片每一頁，搭配好聽的台灣中文配音 tts"
       ]
+    },
+    {
+      "date": "2026-12-17",
+      "title": "請 Muse 製作每天自動更新資訊的網頁",
+      "platform": "AI",
+      "description": "使用 Muse App 製作網頁，每天從  X、Threads、YouTube  查資料",
+      "image": "請 Muse 製作每天自動更新資訊的網頁",
+      "notes": [
+        "資料儲存在雲端空間的資料庫"
+      ],
+      "AI": "Muse Spark 1.3",
+      "prompt": [
+        "我想打造一個空間，主題是 AI 星球，請每天從 X、Threads、YouTube 找一些 OpenAI、Claude、Gemini、Vibe Coding 的有趣分享。",
+        "我想打造一個空間，主題是 Apple 星球，請每天從 X、Threads、YouTube 找一些 SwiftUI、Xcode、Swift、iOS、macOS、Apple 的有趣分享。"
+      ],
+      "medium": "https://medium.com/p/4abcec976b3e"
     }
   ]
 }
