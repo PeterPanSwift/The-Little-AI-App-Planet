@@ -1894,6 +1894,18 @@
       "GitHub": "https://github.com/PeterPanSwift/SingLingo"
     },
     {
+      "date": "2026-12-12",
+      "title": "使用 Google Flow 生圖和改圖",
+      "platform": "AI Image",
+      "description": "研究 Google Flow 的圖片編輯功能",
+      "image": "使用 Google Flow 生圖和改圖",
+      "notes": [
+        "擷取物件、旋轉物件、移動物件、縮放物件"
+      ],
+      "AI": "nano banana 3",
+      "website": "https://flow.google.com/"
+    },
+    {
       "date": "2026-12-13",
       "title": "BIALETTI 經典摩卡壺泡拿鐵",
       "platform": "AI",
