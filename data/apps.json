@@ -1966,6 +1966,18 @@
         "我想打造一個空間，主題是 Apple 星球，請每天從 X、Threads、YouTube 找一些 SwiftUI、Xcode、Swift、iOS、macOS、Apple 的有趣分享。"
       ],
       "medium": "https://medium.com/p/4abcec976b3e"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "使用 Nano Banana 3 生圖和改圖",
+      "platform": "AI Image",
+      "description": "研究 Nano Banana 3 的圖片編輯功能",
+      "image": "使用 Nano Banana 3 生圖和改圖",
+      "notes": [
+        "生成去背圖片、生成 gif、拆解圖片圖層、指定顏色和字型、AI 擴圖(Outpainting)、把圖片變成任意風格、自訂風格"
+      ],
+      "AI": "Gemini, 4 Neon",
+      "website": "https://gemini.google.com/image"
     }
   ]
 }
