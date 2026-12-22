@@ -1990,6 +1990,18 @@
       ],
       "AI": "Gemini, 4 Neon",
       "website": "https://gemini.google.com/image"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "使用 Skydive 畫圖",
+      "platform": "AI",
+      "description": "請 Skydive 在 Cluade whiteboard 畫可愛的企鵝",
+      "image": "使用 Skydive 畫圖",
+      "notes": [
+        "講話控制 Skydive",
+        "輸入文字控制 Skydive"
+      ],
+      "AI": "GPT 6.1 Terra"
     }
   ]
 }
