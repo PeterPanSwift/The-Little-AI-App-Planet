@@ -2002,6 +2002,21 @@
         "輸入文字控制 Skydive"
       ],
       "AI": "GPT 6.1 Terra"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "使用 Grok Build 提供的雲端電腦開發 App",
+      "platform": "AI",
+      "description": "Grok Build 提供雲端的 Mac 和 Linux 虛擬電腦，透過它我們可以方便地從任何裝置開發手機 App，跑 iOS App 交給雲端的 Mac，跑 Android App 交給雲端的 Linux",
+      "image": "使用 Grok Build 提供的雲端電腦開發 App",
+      "notes": [
+        "取得控制權後，我們擁有整台 Mac 的使用權，將可自由地使用鍵盤滑鼠操作雲端的 Mac"
+      ],
+      "AI": "Grok 4.7, high",
+      "prompt": [
+        "用 SwiftUI 製作可愛的打地鼠 App，搭配 AI 繪製的可愛圖片"
+      ],
+      "medium": "https://medium.com/p/d4163e9ac97d"
     }
   ]
 }
