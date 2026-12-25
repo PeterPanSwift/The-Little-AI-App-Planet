@@ -2017,6 +2017,23 @@
         "用 SwiftUI 製作可愛的打地鼠 App，搭配 AI 繪製的可愛圖片"
       ],
       "medium": "https://medium.com/p/d4163e9ac97d"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "晴日手帳",
+      "platform": "SwiftUI",
+      "description": "結合天氣加行事曆，透過捷徑讀取 iOS 天氣和行事曆 App 的資料",
+      "image": "晴日手帳",
+      "notes": [
+        "採用 SwiftUI + SwiftData + App Intents + iPhone Shortcuts 的架構",
+        "使用 iPhone 內建的捷徑取得天氣與行事曆資料，無須使用 WeatherKit、EventKit 或自行架設後端伺服器。",
+        "App 打開時觸發捷徑抓取天氣和行事曆的資料更新畫面"
+      ],
+      "AI": "Codex, GPT 6.3 Astra, high",
+      "prompt": [
+        "請開發 SwiftUI App 和搭配的 iPhone 捷徑，讓使用者能在 App 中查看未來七天（包含今天）的天氣預報和行事曆行程。\n\n## 技術架構\n- 使用 SwiftUI 開發 iOS App。\n- 使用 App Intents 接收捷徑傳入的資料。\n- 使用 SwiftData 儲存資料。\n- 透過 iPhone 內建的捷徑取得天氣和行事曆資料。\n- 不使用 WeatherKit 和 EventKit。\n\n## 捷徑功能\n- 取得目前位置的即時天氣。\n- 取得未來七天的每日天氣預報。\n- 取得未來七天的行事曆行程。\n- 將取得的資料整理成 JSON 格式。\n- 呼叫 App 自訂的 App Intent，將 JSON 資料傳給 App。\n\n## 天氣資料\n- 日期\n- 天氣狀況\n- 目前溫度\n- 最高溫度\n- 最低溫度\n- 降雨機率\n\n## 行事曆資料\n- 行程標題\n- 開始時間\n- 結束時間\n\n## 自動更新機制\n- 透過捷徑的個人自動化功能，在每次開啟 App 或切換回 App 時，自動執行捷徑更新資料。\n- App 開啟時先顯示本機儲存的資料。\n- App Intent 收到新資料後，更新 SwiftData，並自動刷新 SwiftUI 畫面。\n- 避免重複新增相同的資料。\n- 更新失敗時保留原有資料。\n- 顯示最後更新時間。\n\n## App 畫面\n- 使用簡潔、美觀的原生 iOS 設計風格。\n- 依照日期分組，整合顯示每天的天氣和行程。\n- 搭配 AI 繪製的可愛插圖，以北極狐為主角\n\n## 交付項目\n- 完整、可編譯執行的 Xcode 專案。\n- 搭配 App 使用的 .shortcut 捷徑檔案。\n- 提供 iPhone 個人自動化設定教學。"
+      ],
+      "GitHub": "https://github.com/PeterPanSwift/WeatherCalendar"
     }
   ]
 }
