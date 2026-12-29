@@ -2048,6 +2048,22 @@
         "我想打造一個空間，可以輸入 prompt，同時請 Muse、Codex、Claude Code、Antigravity、Grok 回答問題或生成圖片"
       ],
       "medium": "https://medium.com/p/2eb37ac59545"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "透過 Google Drive 發布網頁",
+      "platform": "Webpage",
+      "description": "透過 Google Drive 我們可以方便地分享 html 檔，讓其他人也能連到我們開發的精美網頁",
+      "image": "透過 Google Drive 發布網頁",
+      "notes": [
+        "透過 Google 協作平台發布網頁"
+      ],
+      "AI": "Claude, Opus 5.6, high",
+      "prompt": [
+        "製作經典遊戲 Pong 的 html"
+      ],
+      "website": "https://sites.google.com/view/mypong/pong",
+      "medium": "https://medium.com/p/cfd3fc68baa0"
     }
   ]
 }
