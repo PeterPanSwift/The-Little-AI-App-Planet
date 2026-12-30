@@ -2064,6 +2064,20 @@
       ],
       "website": "https://sites.google.com/view/mypong/pong",
       "medium": "https://medium.com/p/cfd3fc68baa0"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "使用 Codex Cloud 開發和測試 iOS App",
+      "platform": "SwiftUI",
+      "description": "Codex Cloud 提供從雲端電腦的瀏覽器執行 iOS App 的功能，讓我們方便地從任何手機和電腦開發和測試 iOS App。\n最近彼得潘參觀了北投文物館的「百鬼繚亂 — 妖怪WORLD」，覺得妖怪們十分可愛，因此接下來我將以妖怪為主題，示範從手機的 ChatGPT App 使用 Codex Cloud 開發百鬼夜行的雙六 App。",
+      "image": "使用 Codex Cloud 開發和測試 iOS App",
+      "notes": [],
+      "AI": "Codex, 6.3 Astra, high",
+      "prompt": [
+        "用 SwiftUI 開發百鬼夜行的雙六 App，\n1 ~ 4 人模式，\n地圖採用斜俯視立體棋盤設計，\n妖怪固定在中間，行走時地圖平滑移動，\n加上妖怪一格一格跳動的動畫，\n使用 AI 繪製可愛的妖怪圖片，\n妖怪有 13 種，清單如下，\n文福茶釜, 轆轤首, 貓又, 傘妖, 家鳴, 河童, 豆腐小僧, 天狗, 九尾狐, 小豆洗, 雪女, 野衾, 座敷童子"
+      ],
+      "GitHub": "https://github.com/PeterPanSwift/Yako",
+      "medium": "https://medium.com/p/88f7027be81c"
     }
   ]
 }
