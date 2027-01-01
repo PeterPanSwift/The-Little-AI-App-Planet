@@ -2078,6 +2078,23 @@
       ],
       "GitHub": "https://github.com/PeterPanSwift/Yako",
       "medium": "https://medium.com/p/88f7027be81c"
+    },
+    {
+      "date": "2027-01-01",
+      "title": "B612 PTT App",
+      "platform": "SwiftUI",
+      "description": "使用 SwiftUI 和 WebSocket 開發 PTT 的 iOS App",
+      "image": "B612 PTT App",
+      "notes": [
+        "AI 參考 GitHub 的 PTT BBS 研究官方伺服器的行為和程式",
+        "WebSocket Heartbeat：每 30 秒傳送一次 Ping，檢查連線並降低網路閒置斷線的機率"
+      ],
+      "AI": "Codex, GPT 6.3 Astra, high",
+      "prompt": [
+        "使用 SwiftUI 和 WebSocket 開發 ptt 的 iOS App，只需要登入和讀取功能，不需要 po 文功能"
+      ],
+      "GitHub": "https://github.com/PeterPanSwift/PTTReader",
+      "medium": "https://medium.com/p/90add2d5f39b"
     }
   ]
 }
